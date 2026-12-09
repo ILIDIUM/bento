@@ -63,21 +63,21 @@ const CONFIG = {
 			icon: 'mail',
 			link: 'https://gmail.com/',
 		},
-	],
-
-	secondButtonsContainer: [
 		{
-			id: '1',
+			id: '3',
 			name: 'Music',
 			icon: 'headphones',
 			link: 'https://music.yandex.ru',
 		},
 		{
-			id: '2',
+			id: '4',
 			name: 'Figma',
 			icon: 'figma',
 			link: 'https://figma.com/',
 		},
+	],
+
+	secondButtonsContainer: [
 	],
 
 	// ┬  ┬┌─┐┌┬┐┌─┐
@@ -118,6 +118,7 @@ const CONFIG = {
 				},
 			],
 		},
+		{
 	],
 
 	// Second Links Container
